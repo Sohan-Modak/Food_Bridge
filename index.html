@@ -26,8 +26,8 @@
     <h1>FoodBridge</h1>
     <h3>Turning surplus food into shared hope.</h3>
     <p>A simple platform to connect food donors with nearby NGOs and help people in need.</p>
-    <button>🍴Browse Food</button>
-    <button>💖Donate Support</button>
+    <button onclick="document.getElementById('food').scrollIntoView({behavior:'smooth'})">🍴Browse Food</button>
+    <button onclick="document.getElementById('donate').scrollIntoView({behavior:'smooth'})">💖Donate Support</button>
     </div>
     <section class="food-section" id="food">
         <h2>Available Food</h2>
@@ -37,18 +37,24 @@
                 <h3>🍚Rice & Curry</h3>
                 <p>Quantity:20 Meals</p>
                 <p>Location:Kolkata</p>
+                <p>Pickup Time:2.00 PM-4.00 PM</p>
+                <p class="food-status">Status:Available</p>
                 <button>Request Food</button>
             </div>
             <div class="food-card">
                 <h3>🥪Sandwiches</h3>
                 <p>Quantity:15 Meals</p>
                 <p>Location:Howrah</p>
+                <p>Pickup Time:4.00 PM- 6.00 PM</p>
+                <p class="food-status">Status: Available</p>
                 <button>Request Food</button>
             </div>
             <div class="food-card">
                 <h3>🍞Bread & Fruits</h3>
                 <p>Quantity:25 Packs</p>
                 <p>Location:Salt Lake</p>
+                <p>Pickup Time:5.00 PM- 7.00 PM</p>
+                <p class="food-status">Status : Available</p>
                 <button>Request Food</button>
             </div>
         </div>
@@ -238,6 +244,15 @@
     </section>
 
     <div class="features" id="about">
+
+      <h2 class="about-heading">About FoodBridge 🌿</h2>
+
+        <p class="about-description">
+           FoodBridge is a community-driven platform that connects food donors
+           with NGOs to reduce food waste and support people in need.
+           Our goal is to make food donation simple, accessible and meaningful.
+        </p>
+
      <div class="feature-box">
         <h2>🍀Reduce Food Waste</h2>
         <p>Give good food a new purpose</p>
@@ -251,19 +266,85 @@
         <p>Together for a kinder world</p>
      </div>
     </div>
-    <footer class="footer" id="contact">
 
-    <h2>🌿 FoodBridge</h2>
+    <section class="impact-section">
 
-    <p>Turning surplus food into shared hope.</p>
+    
+        <h2>Our Impact 🌍</h2>
 
-    <p>Connecting donors, NGOs and communities.</p>
+    
+     <p class="section-subtitle">
+        Every small contribution can create a meaningful change.
+    
+     </p>
 
-    <hr>
+    
+     <div class="impact-container">
 
-    <p>© 2026 FoodBridge | Team Doom</p>
+        <div class="impact-card">
+            <h3>♻️</h3>
+            <h4>Less Food Waste</h4>
+            <p>Giving surplus food a meaningful purpose.</p>
+        </div>
 
-    </footer>
+        <div class="impact-card">
+            <h3>🤝</h3>
+            <h4>Stronger Communities</h4>
+            <p>Connecting donors and NGOs through one platform.</p>
+        </div>
+
+        <div class="impact-card">
+            <h3>💚</h3>
+            <h4>More Support</h4>
+            <p>Helping food reach people who need it.</p>
+        </div>
+
+    
+     </div>
+
+    </section>
+
+    
+  <footer class="footer" id="footer">
+
+    <div class="footer-container">
+
+        <div class="footer-about">
+            <h2>🌿 FoodBridge</h2>
+            <p>Turning surplus food into shared hope.</p>
+            <p>Connecting food donors, NGOs and communities to create a world with less food waste and more kindness.</p>
+        </div>
+
+        <div class="footer-links">
+            <h3>Quick Links</h3>
+            <a href="#home">Home</a>
+            <a href="#food">Food Listing</a>
+            <a href="#donate">Donate Food</a>
+            <a href="#how-it-works">How It Works</a>
+        </div>
+
+        <div class="footer-links">
+            <h3>Get Involved</h3>
+            <a href="#ngo-registration">Register Your NGO</a>
+            <a href="#volunteer">Become a Volunteer</a>
+            <a href="#support">Support Our Mission</a>
+            <a href="#contact">Contact Us</a>
+        </div>
+
+        <div class="footer-mission">
+            <h3>Our Mission 💚</h3>
+            <p>Reduce food waste, support communities and make surplus food accessible to people in need.</p>
+        </div>
+
+    </div>
+
+    <div class="footer-bottom">
+        <p>© 2026 FoodBridge | Team Doom</p>
+        <p>Made with 💚 for a better tomorrow.</p>
+    </div>
+
+  </footer>
+
     
  </body>
  </html>
