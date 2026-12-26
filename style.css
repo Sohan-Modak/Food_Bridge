@@ -19,26 +19,36 @@ body {
     display: flex;
     justify-content: space-between;
     align-items: center;
-    padding: 20px 50px;
+    flex-wrap: wrap;
+    gap: 15px;
+    padding: 18px 35px;
     background-color: white;
-    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.06);
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.07);
+    position: sticky;
+    top: 0;
+    z-index: 100;
 }
+
 
 .navbar h2 {
     color: #218838;
     font-size: 26px;
+    font-weight: bold;
+
 }
 
 .nav-links {
     display: flex;
     align-items: center;
-    gap: 25px;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 16px;
 }
 
 .nav-links a {
     text-decoration: none;
     color: #24352b;
-    font-size: 16px;
+    font-size: 13px;
     font-weight: 600;
     transition: 0.3s;
 }
@@ -225,6 +235,7 @@ body > hr {
         flex-direction: column;
         gap: 15px;
         padding: 20px;
+        justify-content: center;
     }
 
     .nav-links {
@@ -234,7 +245,7 @@ body > hr {
     }
 
     .nav-links a {
-        font-size: 14px;
+        font-size: 12px;
     }
 
     .hero {
@@ -351,5 +362,347 @@ body > hr {
 
     .donate-section h2 {
         font-size: 27px;
+    }
+}
+
+.how-it-works {
+    text-align: center;
+    padding: 65px 20px;
+    background-color: #ffffff;
+}
+
+.how-it-works h2 {
+    color: #218838;
+    font-size: 32px;
+    margin-bottom: 12px;
+}
+
+.section-subtitle {
+    color: #666;
+    margin-bottom: 35px;
+}
+
+.steps-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 22px;
+    max-width: 1200px;
+    margin: auto;
+}
+
+.step-card {
+    background-color: #f5fff7;
+    border: 1px solid #e0eee3;
+    border-radius: 12px;
+    padding: 28px 20px;
+    width: 250px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.05);
+    transition: 0.3s;
+}
+
+.step-card:hover {
+    transform: translateY(-5px);
+}
+
+.step-card h3 {
+    color: #24352b;
+    margin-bottom: 12px;
+    font-size: 19px;
+}
+
+.step-card p {
+    color: #666;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+@media (max-width: 768px) {
+    .how-it-works {
+        padding: 45px 15px;
+    }
+
+    .how-it-works h2 {
+        font-size: 27px;
+    }
+
+    .steps-container {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .step-card {
+        width: 100%;
+        max-width: 350px;
+    }
+}
+
+.support-section {
+    text-align: center;
+    padding: 70px 20px;
+    background-color: #eaf7ed;
+}
+
+.support-section h2 {
+    color: #218838;
+    font-size: 32px;
+    margin-bottom: 12px;
+}
+
+.support-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+    max-width: 1100px;
+    margin: auto;
+}
+
+.support-card {
+    background-color: white;
+    padding: 30px 22px;
+    width: 290px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.06);
+    transition: 0.3s;
+}
+
+.support-card:hover {
+    transform: translateY(-6px);
+}
+
+.support-card h3 {
+    color: #24352b;
+    margin-bottom: 15px;
+}
+
+.support-card p {
+    color: #666;
+    font-size: 14px;
+    line-height: 1.6;
+    margin-bottom: 22px;
+}
+
+.support-card a {
+    display: inline-block;
+    background-color: #218838;
+    color: white;
+    text-decoration: none;
+    padding: 10px 20px;
+    border-radius: 6px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.support-card a:hover {
+    background-color: #176b2b;
+}
+
+@media (max-width: 768px) {
+    .support-section {
+        padding: 45px 15px;
+    }
+
+    .support-section h2 {
+        font-size: 27px;
+    }
+
+    .support-container {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .support-card {
+        width: 100%;
+        max-width: 350px;
+    }
+}
+
+
+.registration-section {
+    padding: 65px 20px;
+    text-align: center;
+    background-color: #ffffff;
+}
+
+.registration-section h2 {
+    color: #218838;
+    font-size: 32px;
+    margin-bottom: 12px;
+}
+
+.registration-form {
+    max-width: 550px;
+    margin: 35px auto 0;
+    padding: 30px;
+    background-color: #f5fff7;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.07);
+    text-align: left;
+}
+
+.registration-form label {
+    display: block;
+    margin: 15px 0 7px;
+    color: #24352b;
+    font-weight: 600;
+}
+
+.registration-form input,
+.registration-form textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 15px;
+    font-family: Arial, sans-serif;
+}
+
+.registration-form textarea {
+    resize: vertical;
+}
+
+.registration-form input:focus,
+.registration-form textarea:focus {
+    outline: none;
+    border-color: #218838;
+}
+
+.registration-form button {
+    width: 100%;
+    margin-top: 22px;
+    padding: 13px;
+    background-color: #218838;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.registration-form button:hover {
+    background-color: #176b2b;
+}
+
+@media (max-width: 768px) {
+    .registration-section {
+        padding: 45px 15px;
+    }
+
+    .registration-section h2 {
+        font-size: 27px;
+    }
+
+    .registration-form {
+        padding: 22px;
+    }
+}
+
+.volunteer-section {
+    padding: 65px 20px;
+    text-align: center;
+    background-color: #eaf7ed;
+}
+
+.volunteer-section h2 {
+    color: #218838;
+    font-size: 32px;
+    margin-bottom: 12px;
+}
+
+.volunteer-section .registration-form {
+    background-color: white;
+}
+
+@media (max-width: 768px) {
+    .volunteer-section {
+        padding: 45px 15px;
+    }
+
+    .volunteer-section h2 {
+        font-size: 27px;
+    }
+}
+
+.contact-section {
+    padding: 65px 20px;
+    text-align: center;
+    background-color: #ffffff;
+}
+
+.contact-section h2 {
+    color: #218838;
+    font-size: 32px;
+    margin-bottom: 12px;
+}
+
+.contact-form {
+    max-width: 550px;
+    margin: 35px auto 0;
+    padding: 30px;
+    background-color: #f5fff7;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.07);
+    text-align: left;
+}
+
+.contact-form label {
+    display: block;
+    margin: 15px 0 7px;
+    color: #24352b;
+    font-weight: 600;
+}
+
+.contact-form input,
+.contact-form textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 15px;
+    font-family: Arial, sans-serif;
+}
+
+.contact-form textarea {
+    resize: vertical;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+    outline: none;
+    border-color: #218838;
+}
+
+.contact-form button {
+    width: 100%;
+    margin-top: 22px;
+    padding: 13px;
+    background-color: #218838;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.contact-form button:hover {
+    background-color: #176b2b;
+}
+
+@media (max-width: 768px) {
+    .contact-section {
+        padding: 45px 15px;
+    }
+
+    .contact-section h2 {
+        font-size: 27px;
+    }
+
+    .contact-form {
+        padding: 22px;
     }
 }
