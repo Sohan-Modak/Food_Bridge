@@ -27,7 +27,7 @@
     <h3>Turning surplus food into shared hope.</h3>
     <p>A simple platform to connect food donors with nearby NGOs and help people in need.</p>
     <button onclick="document.getElementById('food').scrollIntoView({behavior:'smooth'})">🍴Browse Food</button>
-    <button onclick="document.getElementById('donate').scrollIntoView({behavior:'smooth'})">💖Donate Support</button>
+    <button onclick="openFormSection('donate')">💖Donate Support</button>
     </div>
     <section class="food-section" id="food">
         <h2>Available Food</h2>
@@ -126,7 +126,7 @@
 
     </section>
 
-    <section class="registration-section" id="ngo-registration">
+    <section class="registration-section" id="ngo-registration" hidden>
 
      <h2>NGO Registration 🏢</h2>
 
@@ -157,7 +157,7 @@
 
     </section>
 
-    <section class="volunteer-section" id="volunteer">
+    <section class="volunteer-section" id="volunteer" hidden>
 
      <h2>Become a Volunteer 🙋</h2>
 
@@ -188,7 +188,7 @@
 
     </section>
 
-    <section class="contact-section" id="contact">
+    <section class="contact-section" id="contact" hidden>
 
      <h2>Contact Us 📩</h2>
 
@@ -217,7 +217,7 @@
     </section>
 
 
-    <section class="donate-section" id="donate">
+    <section class="donate-section" id="donate" hidden>
 
       <h2>Donate Surplus Food 💚</h2>
 
@@ -344,6 +344,7 @@
     </div>
 
   </footer>
+  <script src="script.js"></script>
 
     
  </body>
